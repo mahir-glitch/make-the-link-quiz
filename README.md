@@ -1,6 +1,3 @@
-# make-the-link-quiz
-Java console quiz game where players guess the connection between words, with progressive clues, scoring, and custom question sets.
-
 # Make-The-Link Quiz
 
 A Java-based console quiz game where players try to guess the connection between a series of words. The game provides progressive clues and awards more points for correct answers given in fewer attempts.
